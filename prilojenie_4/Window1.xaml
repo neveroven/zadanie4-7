@@ -1,0 +1,18 @@
+﻿<Window x:Class="prilojenie_4.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:prilojenie_4"
+        mc:Ignorable="d"
+        Title="Window1" Height="450" Width="727" Loaded="Window_Loaded">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="266*"/>
+            <ColumnDefinition Width="461*"/>
+        </Grid.ColumnDefinitions>
+        <DataGrid x:Name="dt1" d:ItemsSource="{d:SampleData ItemCount=5}" Visibility="Hidden" Grid.ColumnSpan="2"/>
+        <Button x:Name="b1" Content="Button" HorizontalAlignment="Left" Margin="328,364,0,0" VerticalAlignment="Top" Height="28" Width="84" Visibility="Hidden" Grid.Column="1" Click="b1_Click"/>
+
+    </Grid>
+</Window>
